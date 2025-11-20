@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">My_ListView</string>
+    <string name="title_bird">Ptak</string>
+    <string name="title_cat">Kot</string>
+    <string name="title_dog">Pies</string>
+    <string name="title_fish">Ryba</string>
+    <string name="title_fox">Lis</string>
+    <string name="title_frog">Zaba</string>
+    <string name="title_horse">Kon</string>
+    <string name="title_lion">Lew</string>
+    <string name="title_panda">Panda</string>
+
+    <string name="descrip_bird">Lata, cwierka i paskudzi auta</string>
+    <string name="descrip_cat">Mialczy, pije mleko i trzeba oprozniac kuwete</string>
+    <string name="descrip_dog">Szczeka, obsikuje drzewka, najlepszy kumpel czlowieka</string>
+    <string name="descrip_fish"></string>
+    <string name="descrip_fox"></string>
+    <string name="descrip_frog"></string>
+    <string name="descrip_horse"></string>
+    <string name="descrip_lion"></string>
+    <string name="descrip_panda"></string>
+
+</resources>
